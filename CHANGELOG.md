@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.4.10](https://github.com/City-of-Helsinki/smbackend/compare/smbackend-v4.4.9...smbackend-v4.4.10) (2026-12-09)
+
+
+### Performance Improvements
+
+* Add "value" to select_related to reduce n+1 queries ([d614ec2](https://github.com/City-of-Helsinki/smbackend/commit/d614ec21e62038450f2c4216348aa398db458aec))
+
 ## [4.4.9](https://github.com/City-of-Helsinki/smbackend/compare/smbackend-v4.4.8...smbackend-v4.4.9) (2026-11-10)
 
 
