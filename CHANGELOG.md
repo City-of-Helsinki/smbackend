@@ -1,5 +1,17 @@
 # Changelog
 
+## [4.4.11](https://github.com/City-of-Helsinki/smbackend/compare/smbackend-v4.4.10...smbackend-v4.4.11) (2026-12-16)
+
+
+### Bug Fixes
+
+* Support django 5.2.19 and above ([ad6e269](https://github.com/City-of-Helsinki/smbackend/commit/ad6e269824094c456436d8bfac9f69650aaaa0f6))
+
+
+### Dependencies
+
+* Bump django from 5.2.17 to 5.2.20 ([b360bd8](https://github.com/City-of-Helsinki/smbackend/commit/b360bd83a1ed11ca180c1c46df40e61aaa9c3756))
+
 ## [4.4.10](https://github.com/City-of-Helsinki/smbackend/compare/smbackend-v4.4.9...smbackend-v4.4.10) (2026-12-09)
 
 
