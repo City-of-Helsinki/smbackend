@@ -1,3 +1,4 @@
+import json
 import logging
 from time import time
 
@@ -66,7 +67,7 @@ class Command(BaseCommand):
                 logger.warning(f"Parking payzone {name_fi} has no geometry, skipping")
                 continue
 
-            geom = MultiPolygon(GEOSGeometry(str(geometry), srid=SRC_SRID))
+            geom = MultiPolygon(GEOSGeometry(json.dumps(geometry), srid=SRC_SRID))
             geom.transform(src_to_dest)
 
             origin_id = str(props.get("objectid")) if props.get("objectid") else None

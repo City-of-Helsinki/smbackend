@@ -2,6 +2,7 @@
 This management command updates Vantaa parking areas.
 """
 
+import json
 import logging
 import os
 from itertools import batched
@@ -244,7 +245,9 @@ class Command(BaseCommand):
                 if not geometry:
                     logger.warning(f"Parking area {name_fi} has no geometry, skipping")
                     continue
-                geom = self.get_multi_geom(GEOSGeometry(str(geometry), srid=SRC_SRID))
+                geom = self.get_multi_geom(
+                    GEOSGeometry(json.dumps(geometry), srid=SRC_SRID)
+                )
                 geom.transform(src_to_dest)
 
                 origin_id = (
