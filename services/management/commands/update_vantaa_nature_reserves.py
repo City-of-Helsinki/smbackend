@@ -1,3 +1,4 @@
+import json
 import logging
 
 import restapi
@@ -66,7 +67,9 @@ class Command(BaseCommand):
                 logger.warning(f"Nature reserve {name_fi} has no geometry, skipping")
                 continue
 
-            geom = self.get_multi_geom(GEOSGeometry(str(geometry), srid=SRC_SRID))
+            geom = self.get_multi_geom(
+                GEOSGeometry(json.dumps(geometry), srid=SRC_SRID)
+            )
             geom.transform(src_to_dest)
 
             defaults = {
