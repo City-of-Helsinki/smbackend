@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.4.12](https://github.com/City-of-Helsinki/smbackend/compare/smbackend-v4.4.11...smbackend-v4.4.12) (2027-01-02)
+
+
+### Dependencies
+
+* Bump sqlparse from 0.6.0 to 0.6.1 ([5d03fbc](https://github.com/City-of-Helsinki/smbackend/commit/5d03fbc8290c8874d5e556c7e6f8f4282db3c706))
+
 ## [4.4.11](https://github.com/City-of-Helsinki/smbackend/compare/smbackend-v4.4.10...smbackend-v4.4.11) (2026-12-16)
 
 
